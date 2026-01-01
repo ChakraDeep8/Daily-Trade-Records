@@ -1,0 +1,5 @@
+streamlit
+streamlit-option-menu
+python-dotenv
+pandas
+matplotlib
